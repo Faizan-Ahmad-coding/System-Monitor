@@ -1,0 +1,8 @@
+{
+    "monitoringInterval": 2,
+    "cpuThreshold": 80.0,
+    "memoryThreshold": 85.0,
+    "diskThreshold": 90.0,
+    "logFileLocation": "./logs/",
+    "reportExportDirectory": "./reports/"
+}
